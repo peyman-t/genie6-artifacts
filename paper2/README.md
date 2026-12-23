@@ -1,6 +1,6 @@
-# Clarification Delivery and Semantic Fidelity in LLM-Based Network Configuration Assistants
+# What Gets Lost on Retry? Tracking Operator Intent in LLM-Based Firewall Configuration
 
-[Download the ZIP](https://raw.githubusercontent.com/peyman-t/genie6-artifacts/v1.0/paper2/02-clarification-fidelity.zip) · [Browse all three studies](../)
+[Download the ZIP](https://raw.githubusercontent.com/peyman-t/genie6-artifacts/v1.2/paper2/02-clarification-fidelity.zip) · [Browse all three studies](../)
 
 The archive lets you trace a clarification question from the model's first draft through validation and repair. It includes the requests, original drafts, retries, and recorded follow-up outcomes.
 
@@ -31,5 +31,5 @@ python3 -B analysis.py inputs.zip --audit-dir checked --export checked/paired-li
 The SHA-256 digest of `02-clarification-fidelity.zip` is
 
 ```text
-0960d736a6b3389191fa55dba7177173877576dedcc3e92778704c6fdf548088
+61a9ef483e43505b621c8ec5310334a1c3110b8ca877fe8028d36ef6f8d5819e
 ```

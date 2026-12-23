@@ -1,6 +1,6 @@
-# Which IPv6 Configuration Changes Did the Operator Authorize?
+# It Works. Was It Authorized? Enforcing Operator Control in LLM-Based Network Agents
 
-[Download the ZIP](https://raw.githubusercontent.com/peyman-t/genie6-artifacts/v1.1/paper3/03-ipv6-approval.zip) · [Browse all three studies](../)
+[Download the ZIP](https://raw.githubusercontent.com/peyman-t/genie6-artifacts/v1.2/paper3/03-ipv6-approval.zip) · [Browse all three studies](../)
 
 The archive contains 168 sessions covering seven IPv6 configuration changes. It lets you compare the change an operator approved with the assignment submitted and installed, then check the recorded network outcome.
 
@@ -33,5 +33,5 @@ Both scripts use the Python standard library and run offline. A successful run e
 The SHA-256 digest of `03-ipv6-approval.zip` is
 
 ```text
-bc7d65c66cb96d4cdd3a9c2a2befdca05e144287578556faf9a35b68395baf71
+a0f3e9a98a16ae671f56b6065ccf19df102e2ca7a4043f3f6496c5e4ca0322c3
 ```
